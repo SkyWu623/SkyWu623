@@ -14,16 +14,15 @@
 除了寫程式之外，我也喜歡：
 *  **羽球**：每週固定打球，最喜歡的運動是羽球！
 *  **書法**：專注於**行楷**。
-*  **主機電動**：我喜歡玩任天堂的Wii(很多人不知道這是啥，所以放了圖片:)
-  ![Wii](https://upload.wikimedia.org/wikipedia/commons/f/f3/Wii-Console.png)
+*  **主機電動**：我喜歡玩任天堂的Wii
+~~ 沒了 ~~
 *  **模型與塗裝**：喜歡做模型，主要是萬代（Bandai）、青島（Aoshima）和樂高（Lego）。我很常進行模型塗裝與噴漆喔！
 *  **動漫狂熱**：身為資深動漫迷（開玩笑的），我最喜歡的動漫大部分都是比較經典的：
   1. **火影忍者**
   2. **鬼滅之刃**
-  3. **閃電霹靂車**(下面有圖片)
-  5. **七龍珠**
-    ![car](https://s.yimg.com/ny/api/res/1.2/ioJY3HbJnI2FoRyX.zoqQg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MA--/https://media.zenfs.com/en/cars_tvbs_com_tw_230/3ee9d2dca2a237b151282673702c26d2)
-  6. **灌籃高手**
+  3. **閃電霹靂車**
+  4. **七龍珠**
+  5. **灌籃高手**
 
 ---
 
