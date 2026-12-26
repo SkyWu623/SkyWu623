@@ -22,6 +22,7 @@
   1. **火影忍者**
   2. **鬼滅之刃**
   3. **閃電霹靂車**
+  ![閃電霹靂車圖片](https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2015/03/CF000.jpg?fit=1024%2C768&ssl=1)
   4. **七龍珠**
   5. **灌籃高手**
 
